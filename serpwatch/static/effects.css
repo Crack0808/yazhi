@@ -1,0 +1,28 @@
+.effects {grid-column:1/-1}
+.effects-head {display:flex; flex-wrap:wrap; gap:6px 16px; align-items:center; margin-bottom:16px;
+  color:var(--ink-2); font-size:14px}
+.effects-head h2 {color:var(--ink)}
+.effects-head a {margin-left:auto}
+.effects-list {max-height:min(28rem,60vh); overflow:auto; border:1px solid var(--grid); border-radius:10px}
+.effects thead th {position:sticky; top:0; z-index:1; box-shadow:0 1px var(--grid)}
+.effects tbody th {background:transparent; border-top:1px solid var(--grid); font-size:14px;
+  color:var(--ink); white-space:normal; overflow-wrap:anywhere; min-width:7em}
+.effects td {white-space:nowrap}
+.effects td:last-child {font-size:13px; color:var(--ink-2)}
+.effects p {font-size:13px; color:var(--ink-2); margin-top:12px}
+.effects p + p {margin-top:3px}
+@media(max-width:870px) {
+  .effects table,.effects tbody {display:block}
+  .effects thead {position:absolute; clip-path:inset(50%); width:1px; height:1px; overflow:hidden}
+  .effects tr {display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); align-items:center;
+    gap:10px; padding:14px}
+  .effects tr + tr {border-top:1px solid var(--border)}
+  .effects tbody th,.effects td {padding:0; min-width:0; border:0; white-space:normal}
+  .effects tbody th,.effects td:last-child {grid-column:1/-1}
+  .effects td::before {display:block; content:attr(data-label); color:var(--ink-2); font-size:12px; margin-bottom:2px}
+  .effects td:last-child::before {display:inline; margin-right:8px}
+}
+@media(max-width:520px) {
+  .effects-head span {width:100%; order:1}
+  .effects-head a {font-size:13px}
+}

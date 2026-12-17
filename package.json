@@ -1,0 +1,14 @@
+{
+  "name": "serpwatch-browser",
+  "private": true,
+  "description": "SerpWatch local media account browser",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "playwright-core": "1.66.0"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.cjs"
+  }
+}

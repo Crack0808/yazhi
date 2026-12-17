@@ -1,0 +1,84 @@
+/* 任務內容與自動發布 */
+.pub-back,.compose header,.pub-controls,.clear-token {display:flex; align-items:center; gap:10px}
+.pub-back {font-size:14px; width:fit-content; gap:6px; margin-bottom:16px; color:var(--ink-2)}
+.publish-grid {display:grid; grid-template-columns:minmax(0,1fr) minmax(288px,31%); gap:20px; align-items:start}
+.publish-grid .card {margin:0; padding:24px}
+.publish-grid h2 {font-size:16px; margin:0}
+.compose header {flex-wrap:wrap}
+.compose header span,.compose small,.compose label span,.compose output,.publish-grid .sub {
+  font-size:13px; color:var(--ink-2); font-weight:400; overflow-wrap:anywhere}
+.compose header span {margin-left:auto}
+.compose label:not(.clear-token) {display:block; font-weight:600; margin:20px 0 7px; font-size:14px}
+.compose label span {margin-left:9px; font-size:12px}
+.compose small {display:block; margin-top:6px}
+.compose input:not([type=checkbox]),.compose textarea {padding:11px 13px; font-size:15px}
+.compose textarea {display:block; line-height:1.8; min-height:210px}
+.publish-media {min-inline-size:0; margin:21px 0 0; padding:10px 16px 15px; border:1px solid var(--grid);
+  border-radius:11px; background:var(--soft)}
+.publish-media legend {padding:0 6px; color:var(--accent); font-size:14px; font-weight:650}
+.compose .publish-media label {margin-top:5px}
+.publish-tag {background:var(--accent-soft); border-color:transparent}
+.publish-tag #tag-note {overflow-wrap:anywhere; line-height:1.65}
+.publish-tag .tag-warning {color:var(--amber-ink)}
+.pub-info [data-tag-value] {font-weight:600; color:var(--accent)}
+.publish-grid [hidden] {display:none}
+.compose .publish-media input[type=file] {padding:6px; font-size:14px; text-overflow:ellipsis}
+.publish-media input::file-selector-button {font:inherit; color:var(--accent); background:var(--accent-soft);
+  border:none; border-radius:6px; margin-right:10px; padding:7px 12px; cursor:pointer}
+.video-settings {display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr)); gap:10px; margin:12px 0 8px}
+.video-settings>div {display:flex; flex-direction:column; justify-content:flex-end; min-width:0}
+.video-settings select {font-size:14px; padding:9px}
+.account-caption {display:flex; align-items:baseline; justify-content:space-between; gap:10px; font-size:14px}
+.account-caption a {font-weight:550}
+.compose select,.account-empty-target {width:100%; min-width:0; padding:11px 13px; font-size:15px; text-overflow:ellipsis}
+.account-empty-target {border-radius:9px; background:var(--soft); color:var(--ink-2)}
+.compose small[hidden] {display:none}
+.compose small[data-need-account] {color:var(--amber-ink)}
+.compose article,.pub-info {overflow-wrap:anywhere}
+.pub-controls {justify-content:flex-end; margin-top:18px; flex-wrap:wrap}
+.pub-controls output {margin-right:auto}
+.compose [aria-busy=true] button {opacity:.6; pointer-events:none}
+.compose .clear-token {margin-top:10px; font-size:13px; color:var(--ink-2); gap:6px}
+.clear-token input {width:16px; height:16px; margin:0}
+.pub-notice {margin:0 0 18px; color:var(--amber-ink); font-size:13.5px; background:var(--chip-amber); border-radius:10px; padding:11px 14px;
+  border:1px solid color-mix(in srgb,currentColor 20%,transparent)}
+.compose .pub-notice {margin:16px 0 0}
+.compose .pub-notice a {display:inline-block; margin-left:5px}
+.pub-notice.failed,.chip.pub-failed {background:var(--chip-negative); color:var(--bad-ink)}
+.pub-notice.published,.chip.pub-published {background:var(--chip-positive); color:var(--good-ink)}
+.pub-back:hover,.pub-info summary,.compose summary {color:var(--accent); font-weight:550; text-decoration:none; font-size:14px}
+.pub-info p,.compose .sub,.compose details p,.compose .published-url {display:block; margin-top:12px; font-size:14px; color:var(--ink-2)}
+.pub-info h3 {font-size:15px; margin-bottom:0}
+.pub-info dl {display:grid; grid-template-columns:auto minmax(0,1fr); gap:12px 18px; margin:19px 0; font-size:14px}
+.pub-info dt {color:var(--ink-2)}
+.pub-info dd {text-align:right; margin:0; overflow-wrap:anywhere; font-weight:550}
+.pub-info .btn {width:100%; margin:10px 0 4px}
+.pub-info pre,.pub-info code {font-size:12px; overflow-wrap:anywhere; white-space:pre-wrap}
+.pub-info pre {padding:12px; border-radius:8px; background:var(--soft); line-height:1.6}
+.pub-info details,.compose details {margin-top:14px}
+.pub-info .sub,.detach,.compose article {padding-top:18px; margin-top:18px; border-top:1px solid var(--grid)}
+.detach button {color:var(--bad-ink); margin-top:10px}
+.compose article h3 {font-size:18px; margin:0 0 12px}
+.compose article p {white-space:pre-wrap; line-height:1.85}
+.compose .published-url {color:var(--accent); overflow-wrap:anywhere; margin-bottom:10px}
+@media(max-width:850px) {
+  .publish-grid {grid-template-columns:minmax(0,1fr); gap:15px}
+  .publish-grid .card {padding:18px}
+  .pub-info dl {gap:7px 16px}
+}
+@media(min-width:851px) and (max-height:800px) {
+  .compose textarea {min-height:155px; height:23vh}
+  .compose label:not(.clear-token) {margin-top:13px}
+}
+@media(max-width:520px) {
+  .compose input:not([type=checkbox]),.compose textarea {font-size:16px}
+  .compose header {gap:6px}
+  .compose header span {font-size:11px}
+  .compose header h2 {font-size:16px}
+  .pub-controls output {width:100%}
+  .pub-controls button {flex:1}
+}
+.compose .account-caption strong {font-size:14px; margin:18px 0 7px}
+
+.compose [data-cloud][hidden] {display:none}
+.compose [data-cloud] {padding:12px; margin-block:12px; background:var(--accent-soft); border-radius:8px; line-height:1.6}

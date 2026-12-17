@@ -1,0 +1,31 @@
+{
+  "settings": {
+    "provider": "serpapi",
+    "gl": "tw",
+    "hl": "zh-tw",
+    "google_domain": "google.com.tw",
+    "depth": 30,
+    "target_rank": 10,
+    "db": "data/serpwatch.db",
+    "report_dir": "reports",
+    "workbench_port": 8765
+  },
+  "negative_terms": [
+    "詐騙", "诈骗", "詐欺", "欺詐", "騙局", "骗局", "不推薦", "不推荐",
+    "差評", "差评", "糾紛", "纠纷", "爆料", "投訴", "投诉", "踩雷",
+    "態度很差", "服務很差", "爭議", "黑心", "違法", "起訴", "起诉",
+    "裁罰", "罰款", "欠薪", "侵權", "倒閉", "個資外洩"
+  ],
+  "positive_terms": ["榮獲", "獲獎", "得獎", "好評", "優良", "表揚", "肯定", "佳績"],
+  "clients": [
+    {
+      "id": "demo",
+      "name": "示範科技",
+      "keywords": ["示範科技", "示範科技 評價"],
+      "owned_domains": ["example.com"],
+      "negative_terms": [],
+      "positive_terms": [],
+      "labels": {}
+    }
+  ]
+}

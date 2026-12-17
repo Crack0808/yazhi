@@ -1,0 +1,109 @@
+.account-heading,.account-tools,.account-editor footer,.account-fixed,.account-wait-row,.account-back,.account-list form {
+  display:flex; align-items:center; gap:10px
+}
+.account-heading {flex-wrap:wrap; gap:16px}
+.account-tools {max-width:100%}
+.account-tools .pick {max-width:min(260px,42vw)}
+.account-tools summary span {overflow:hidden; text-overflow:ellipsis}
+.account-tools .primary {white-space:nowrap}
+.account-heading p a,.account-list td a {white-space:nowrap}
+.account-error {background:var(--chip-negative); color:var(--bad-ink)}
+.account-wait {padding:0 18px; color:var(--accent); background:var(--accent-soft); border-radius:10px; margin-bottom:18px}
+.account-wait-row {padding:14px 0; align-items:flex-start; overflow-wrap:anywhere}
+.account-wait-row+.account-wait-row {border-top:1px solid var(--border)}
+.account-wait-row form {margin-left:auto; white-space:nowrap; align-self:center}
+.account-wait-row form[aria-busy] {pointer-events:none; opacity:.65}
+.account-wait .ico {margin-top:2px}
+.account-wait p,.account-guide p,.account-empty p {font-size:14px; color:var(--ink-2)}
+.account-empty {text-align:center; padding:clamp(32px,7vw,88px) 20px}
+.account-empty>.ico {color:var(--accent); background:var(--accent-soft); padding:12px; box-sizing:content-box; border-radius:16px}
+.account-empty h2 {margin:16px 0 8px}
+.account-empty p {max-width:430px; margin:0 auto 20px}
+.account-list {padding:0; overflow:hidden}
+.account-filter {display:grid; grid-template-columns:minmax(240px,340px) minmax(128px,180px) 145px 1fr;
+  align-items:center; gap:10px; padding:20px}
+.account-filter label {position:relative}
+.account-filter label .ico {position:absolute; top:50%; left:12px; transform:translateY(-50%); color:var(--subtle)}
+.account-filter input[type=search] {padding-left:36px}
+.account-filter output {font-size:13px; color:var(--ink-2); text-align:right; white-space:nowrap}
+.account-list th:first-child,.account-list td:first-child {padding-left:20px}
+.account-list th:last-child,.account-list td:last-child {text-align:right; padding-right:20px; width:1%; white-space:nowrap}
+.account-list td {padding-block:16px}
+.account-list td:nth-child(-n+3) {width:21%}
+.account-list td:nth-child(4) a,.account-list small {display:block; margin-top:4px; font-size:12.5px}
+.account-list small,.account-mode {color:var(--ink-2)}
+.account-list small:empty {display:none}
+.account-mode {display:block; font-size:12px}
+.account-list form {justify-content:flex-end; gap:14px; white-space:nowrap}
+.account-list form button {padding:7px 0; gap:6px; border:0; box-shadow:none; color:var(--ink-2); background:none}
+.account-list form .account-login {color:var(--accent); border-radius:8px; background:var(--accent-soft); padding:8px 12px}
+.account-list form button:hover {color:var(--accent-strong); text-decoration:underline}
+.account-back {width:fit-content; gap:6px; font-size:14px; color:var(--ink-2); margin-bottom:16px}
+.account-grid {display:grid; grid-template-columns:minmax(0,1fr) minmax(288px,31%); gap:20px; align-items:start}
+.account-grid .card {padding:24px; margin:0}
+.account-fixed {margin-bottom:8px; flex-wrap:wrap}
+.account-editor fieldset {margin:0; padding:0; border:0; min-width:0}
+.account-editor fieldset[hidden],.account-guide [hidden] {display:none}
+.account-editor label {display:block; font-size:14px; font-weight:600; margin:18px 0 7px}
+.account-editor label[for=platform] {margin-top:0}
+.account-advanced {border-top:1px solid var(--grid); padding-top:15px; margin-top:22px}
+.account-advanced summary {display:flex; align-items:center; font-size:14px; gap:9px; font-weight:550; list-style:none}
+.account-advanced summary::-webkit-details-marker {display:none}
+.account-advanced summary span {margin-left:auto; color:var(--ink-2); font-weight:400; font-size:13px}
+.account-advanced[open] summary .ico {transform:rotate(180deg)}
+.account-advanced:not([open])+footer {margin-top:16px}
+.account-editor label span,.account-editor small {font-size:13px; color:var(--ink-2); font-weight:400}
+.account-editor label span {margin-left:8px}
+.account-editor small {display:block; margin-top:6px}
+.account-editor footer {margin-top:24px; border-top:1px solid var(--grid); padding-top:18px; flex-wrap:wrap}
+.account-editor footer a {margin-right:auto}
+.account-guide h2 {font-size:16px}
+.account-guide p {line-height:1.75; margin-top:12px}
+.account-guide .account-next {border-top:1px solid var(--grid); padding-top:16px; margin-top:18px}
+@media(max-width:960px) {
+  .account-list th,.account-list td {padding-inline:9px}
+  .account-list td:nth-child(-n+3) {width:19%}
+  .account-list form {gap:10px}
+}
+@media(max-width:850px) {
+  .account-grid {grid-template-columns:minmax(0,1fr); gap:16px}
+  .account-grid .card {padding:18px}
+  .account-tools .popup {left:0; right:auto}
+  .account-wait-row {display:grid; grid-template-columns:auto minmax(0,1fr)}
+  .account-wait-row form {margin-left:0; grid-column:2}
+  .account-filter {grid-template-columns:1fr 1fr auto; padding:16px}
+  .account-filter label {grid-column:1/-1}
+  .account-list thead {display:none}
+  .account-list table,.account-list tbody {display:block}
+  .account-list tr {border-top:1px solid var(--grid); padding:16px; display:grid; gap:12px;
+    grid-template-columns: minmax(0,1fr) minmax(115px,35%)}
+  .account-list tr td:nth-child(n) {display:block; width:auto; padding:0; border:0}
+  .account-list tr td:nth-child(3) {grid-row:1; grid-column:2; text-align:right}
+  .account-list tr td:nth-child(4) {text-align:right}
+  .account-list tr td:nth-child(4) .num::before {content:"已發布 "}
+  .account-list tr td:last-child {grid-column:1/-1}
+  .account-list form {gap:22px}
+  .account-list form .account-login {margin-right:auto}
+}
+@media(max-width:520px) {
+  .account-tools {width:100%; justify-content:space-between}
+  .account-tools .pick {min-width:0; max-width:100%}
+  .account-tools .primary,.account-tools .pick>summary,.account-editor footer>* {padding-inline:10px}
+  .account-editor input:not([type=hidden]),.account-editor select {font-size:16px}
+  .account-editor footer {gap:6px}
+  .account-filter {grid-template-columns:1fr 1fr}
+  .account-filter output {grid-column:1/-1}
+}
+.account-providers {display:flex; flex-wrap:wrap; gap:6px; margin-bottom:18px; padding-bottom:14px; border-bottom:1px solid var(--border)}
+.account-providers a {padding:6px 13px; border-radius:999px; font-size:13.5px; font-weight:550; color:var(--ink-2); border:1px solid var(--border); background:var(--surface)}
+.account-providers a:hover {color:var(--ink); text-decoration:none; border-color:var(--border-strong)}
+.account-providers a[aria-current] {background:var(--accent-soft); color:var(--accent); border-color:color-mix(in srgb,var(--accent) 40%,transparent)}
+.account-guide code {display:block; margin-top:6px; font-size:13px; overflow-wrap:anywhere}
+.account-guide {min-width:0}
+.account-editor h2 {font-size:16px}
+
+.account-editor label.account-consent {display:flex; align-items:flex-start; gap:10px}
+.account-editor .account-consent input,.account-list input[type=checkbox] {width:16px; height:16px; margin:3px 0; flex-shrink:0; accent-color:var(--accent)}
+.account-editor .account-consent span {margin:0; font-size:14px; color:var(--ink); font-weight:500}
+.account-editor .tag-preview {display:block; margin-top:10px; padding:10px 13px; line-height:1.6;
+  color:var(--accent); background:var(--accent-soft); border-radius:8px; overflow-wrap:anywhere}

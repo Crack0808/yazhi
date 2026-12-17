@@ -1,0 +1,94 @@
+/* 獨立登入頁和工作台帳號設定使用相同的表單樣式。 */
+.auth-page {
+  min-height:100vh; min-height:100svh; display:grid; place-items:center; padding:clamp(14px,4vh,42px) 14px;
+  background-image:radial-gradient(ellipse at 50% 35%,var(--accent-soft),transparent 68%);
+}
+.auth-panel {
+  width:min(424px,100%); min-width:0; padding:clamp(22px,5vw,36px);
+  background:var(--surface); border:1px solid var(--border); border-radius:18px;
+  box-shadow:0 16px 44px -16px #151b2826,var(--shadow);
+}
+.auth-brand {
+  display:flex; align-items:center; gap:10px; margin-bottom:24px;
+  font-size:19px; font-weight:700; line-height:1.3; letter-spacing:-.035em;
+}
+.auth-panel h1 {font-size:23px}
+.auth-intro {margin:6px 0 22px; color:var(--ink-2); font-size:13.5px}
+.auth-intro bdi {font-weight:600; color:var(--ink)}
+.auth-field {min-width:0}
+.auth-field>div {display:flex; align-items:center; justify-content:space-between; gap:4px}
+.auth-field label {display:block; font-weight:550; font-size:13.5px; line-height:22px}
+.auth-field .auth-show {
+  min-height:22px; font-size:12.5px; line-height:22px; padding:0; color:var(--accent);
+  border:0; background:none; box-shadow:none;
+}
+.auth-field .auth-show:hover {text-decoration:underline; text-underline-offset:3px}
+.auth-field input {margin-top:6px}
+.auth-field input:not([type=radio],[type=checkbox]) {min-height:40px}
+.auth-panel input:not([type=radio],[type=checkbox]) {min-height:44px; font-size:16px}
+.auth-panel .auth-field+.auth-field {margin-top:16px}
+.auth-panel button.primary {width:100%; min-height:44px; margin-top:22px; font-size:15px; font-weight:600}
+.auth-panel #auth-code {
+  text-align:center; letter-spacing:.4em; text-indent:.4em;
+  font:600 22px/1.45 var(--mono); font-variant-numeric:tabular-nums;
+}
+.auth-panel #auth-code::placeholder {opacity:.55}
+.auth-back {display:flex; align-items:center; gap:6px; width:fit-content; margin:18px auto 0; font-size:13.5px}
+.auth-qr {
+  width:fit-content; max-width:100%; margin:0 auto 10px; overflow:hidden;
+  border:1px solid var(--border); background:white; border-radius:10px;
+}
+.auth-qr svg {display:block; max-width:100%; height:auto}
+.auth-key {margin-bottom:20px; font-size:13px; color:var(--ink-2)}
+.auth-key summary {color:var(--accent); width:fit-content; margin:auto; padding:3px}
+.auth-key p {margin:8px 0}
+.auth-key code {
+  display:block; padding:10px 8px; overflow-wrap:anywhere; text-align:center; font-size:14px;
+  user-select:all; -webkit-user-select:all;
+}
+
+/* 帳號設定 */
+.auth-settings {max-width:480px}
+.auth-admin {max-width:none; display:grid; grid-template-columns:minmax(0,1fr) clamp(300px,27%,360px); gap:20px; align-items:start}
+.auth-admin>div {min-width:0}
+.auth-settings h2 .chip {margin-left:8px; vertical-align:middle}
+.auth-settings h2:has(+ .muted) {margin-bottom:4px}
+.auth-create {display:grid; grid-template-columns:1fr 1fr auto; align-items:end; gap:14px; margin:18px 0 10px}
+.auth-create button.primary,.auth-personal form>button {min-height:40px}
+.auth-settings #auth-format {font-size:12.5px}
+.auth-list {list-style:none; padding:0; margin:0}
+.auth-list li {
+  display:flex; align-items:center; flex-wrap:wrap; gap:10px 18px; padding:15px 0;
+  border-top:1px solid var(--grid); font-size:13.5px;
+}
+.auth-list li:last-child {padding-bottom:0}
+.auth-person {display:flex; flex-wrap:wrap; align-items:center; gap:6px 10px; min-width:0}
+.auth-person strong {overflow-wrap:anywhere; font-weight:600}
+.auth-binding {color:var(--ink-2); font-size:12.5px}
+.auth-binding .chip {margin-left:3px}
+.auth-controls {display:flex; gap:8px; margin-left:auto}
+.auth-controls button {padding:5px 10px; font-size:13px}
+.auth-personal form {padding-top:20px; margin-top:18px; border-top:1px solid var(--grid)}
+.auth-personal .auth-field+.auth-field {margin-top:14px}
+.auth-personal form p {margin:12px 0 16px; font-size:13px}
+.auth-enrolled {display:flex; align-items:center; gap:6px; margin-top:8px; color:var(--good-ink); font-size:13px}
+@media(max-width:1120px) {
+  .auth-admin {grid-template-columns:1fr; gap:0}
+  .auth-personal form {display:grid; grid-template-columns:1fr 1fr; align-items:end; column-gap:14px}
+  .auth-personal form h2,.auth-personal form p {grid-column:1/-1}
+  .auth-personal form>button {justify-self:start}
+  .auth-personal form .auth-field+.auth-field {margin-top:0}
+}
+@media(max-width:660px) {
+  .auth-create,.auth-personal form {display:block}
+  .auth-create .auth-field+.auth-field,.auth-personal form .auth-field+.auth-field {margin-top:14px}
+  .auth-create button.primary {margin-top:16px}
+  .auth-create button.primary,.auth-personal form>button {width:100%}
+  .auth-list .auth-person {width:100%}
+}
+@media(max-width:440px) {
+  .auth-controls {width:100%; margin:0}
+}
+@media print {
+  .auth-page .auth-panel,.auth-settings {display:none}
+}

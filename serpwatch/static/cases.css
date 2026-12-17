@@ -1,0 +1,150 @@
+/* 案件總覽 */
+.cases-heading p,.case-actions,.case-toolbar,.case-controls,.search-box,.source-line,
+.source-line a,.result-inner,.metric-mark,.origin,.case-toolbar h2,.case-list th button {
+  display:flex; align-items:center;
+}
+.cases-heading p {gap:7px; font-size:13px}
+.case-actions,.case-controls {gap:12px}
+.client-pick summary span {max-width:min(26vw,240px); overflow:hidden; text-overflow:ellipsis}
+.client-pick .manage-client {color:var(--accent); justify-content:flex-start; gap:8px}
+.client-pick a:not(.manage-client)+.manage-client {margin-top:5px; border-top:1px solid var(--grid); padding-top:11px}
+.case-actions button {padding-inline:18px}
+.metrics {display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:14px; margin:0 0 18px}
+.metric {--size:44px; --inset:20px; --gap:16px; padding:18px var(--inset); position:relative;
+  display:flex; flex-direction:column; justify-content:center;
+  padding-left:calc(var(--inset) + var(--size) + var(--gap)); background:var(--surface); border:1px solid var(--grid);
+  border-radius:var(--radius); box-shadow:var(--shadow)}
+.metric-mark {position:absolute; left:var(--inset); top:50%; transform:translateY(-50%);
+  height:var(--size); width:var(--size); border-radius:11px; justify-content:center;
+  color:var(--accent); background:var(--accent-soft)}
+.metric-mark.inbox {background:var(--chip-amber); color:var(--amber-ink)}
+.metric-mark.target {background:var(--chip-negative); color:var(--bad-ink)}
+.metric-mark.done {background:var(--chip-positive); color:var(--good-ink)}
+.metric dt {font-size:13px; color:var(--ink-2); font-weight:500}
+.metric dd {margin:4px 0 0; font-weight:650; font-size:26px; letter-spacing:-.02em; line-height:1.1}
+.case-list.card {padding:0}
+.case-toolbar {justify-content:space-between; gap:16px; padding:14px 18px 14px 22px}
+.case-headline {display:flex; align-items:center; justify-content:space-between}
+#case-sort {display:none}
+.case-toolbar h2 {gap:10px; margin:0; font-size:16px}
+#result-count {display:inline-flex; align-items:center; justify-content:center; font-size:12px; min-width:22px; height:21px;
+  padding:0 7px; color:var(--accent); background:var(--accent-soft); border-radius:999px; font-weight:600}
+.search-box {min-width:0; width:clamp(234px,22vw,315px); color:var(--subtle); position:relative}
+.search-box .ico {position:absolute; left:12px; pointer-events:none}
+.search-box input[type=search] {padding:6px 35px 6px 36px; font-size:13.5px; height:36px}
+.search-box:focus-within {color:var(--accent)}
+.search-box kbd {position:absolute; right:9px; font:12px/17px var(--font); color:var(--subtle); text-align:center;
+  border:1px solid var(--border); border-bottom-width:2px; min-width:19px; padding:0 4px; border-radius:5px; background:var(--surface); pointer-events:none}
+.search-box:focus-within kbd,.search-box input:not(:placeholder-shown)+kbd {display:none}
+.status-pick summary {font-size:13.5px; min-height:36px; padding:6px 12px}
+.status-pick[open] .popup {display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); width:min(268px,85vw)}
+.cases {table-layout:fixed}
+.cases th,.cases td {padding:13px 10px}
+.cases th {height:40px; padding-block:8px; border-top:1px solid var(--grid); font-size:12.5px}
+.cases th:first-child,.cases td:first-child {padding-left:23px}
+.cases th:nth-child(2) {width:13%}
+.cases th:nth-child(3) {width:11%}
+.cases th:nth-child(4) {width:14%}
+.cases th:nth-child(5) {width:13%}
+.cases th:nth-child(6) {width:155px}
+.cases th:last-child {width:46px}
+.cases th small {font-size:11.5px; margin-left:2px}
+.cases th button {background:none; border:none; font:inherit; box-shadow:none; padding:0; color:inherit; gap:6px; border-radius:2px}
+.cases th button:hover,.cases th[aria-sort] button .ico {color:var(--accent)}
+.cases th[aria-sort=descending] .ico {transform:rotate(180deg)}
+.cases tbody tr {cursor:pointer}
+.cases tbody tr:last-child td:first-child {border-bottom-left-radius:var(--radius)}
+.cases tbody tr:last-child td:last-child {border-bottom-right-radius:var(--radius)}
+.result-inner {gap:13px}
+.result-text {min-width:0; flex:1}
+.origin {width:34px; height:34px; border-radius:9px; justify-content:center; flex:none;
+  color:var(--ink-2); background:var(--chip-neutral)}
+.origin.news {color:var(--accent); background:var(--accent-soft)}
+.origin.chat {color:var(--violet); background:var(--chip-violet)}
+.case-name {font-size:14px; line-height:1.5; font-weight:600; color:var(--ink); display:-webkit-box;
+  -webkit-box-orient:vertical; -webkit-line-clamp:2; overflow:hidden; overflow-wrap:anywhere}
+.cases tr:hover :is(.case-name,.drill) {color:var(--accent); text-decoration:none}
+.source-line {margin-top:4px; line-height:1.45; flex-wrap:wrap; gap:4px 8px; font-size:12.5px}
+.source-line a {color:var(--subtle); gap:3px; overflow-wrap:anywhere}
+.source-line a:hover {color:var(--accent)}
+.block-tag,.single {padding:1px 6px; color:var(--ink-2); background:var(--chip-neutral); border-radius:4px; font-size:11.5px}
+.customer {font-weight:500}
+.position {font-size:15px; letter-spacing:-.01em; font-weight:650}
+.position small {font-size:13px; font-weight:550; margin-right:2px}
+.position.hot {color:var(--bad-ink)}
+.spark {display:block; width:96px; height:32px; max-width:100%; color:var(--accent)}
+.route-label {display:block; font-size:12px; margin-top:4px; color:var(--ink-2); line-height:1.4}
+.updated {font-size:13px; color:var(--ink-2)}
+.drill,.quiet {color:var(--subtle)}
+.quiet,.gone {font-size:13px}
+.gone {color:var(--good-ink)}
+.list-empty {padding:50px 18px 56px; text-align:center; font-size:14px; color:var(--ink-2)}
+.list-empty h3 {margin:10px 0 6px; color:var(--ink)}
+[aria-busy=true] .ico {animation:turn 1s linear infinite}
+@keyframes turn {to {transform:rotate(360deg)}}
+@media(max-width:1100px) {
+  .metrics {gap:12px}
+  .metric {--inset:16px; --gap:12px; padding-block:16px}
+  .cases th:first-child,.cases td:first-child {padding-left:16px}
+  .cases th:last-child {width:34px}
+  .cases th:nth-child(2) {width:11%}
+  .cases th:nth-child(6) {width:113px}
+  .cases th:nth-child(3) {width:98px}
+  .cases .result-inner {gap:10px}
+  .updated {line-height:1.5}
+}
+@media(max-width:850px) {
+  .metrics {grid-template-columns:1fr 1fr; margin-bottom:18px}
+  .case-toolbar {display:block; padding:15px 18px}
+  .case-headline {margin-bottom:12px}
+  #case-sort:not([hidden]) {display:block; width:auto; font-size:13px; color:var(--ink-2); padding:5px 30px 5px 10px; min-height:34px; background-position:right 9px center}
+  .search-box {flex:1}
+  .cases,.cases tbody {display:block}
+  .cases thead {display:none}
+  .cases tbody tr {display:grid; grid-template-columns:1fr auto auto; gap:7px 16px; padding:16px 18px; border-top:1px solid var(--grid);
+      grid-template-areas:"result result stage" "client rank trend" "updated rank trend"}
+  .cases tbody td,.cases tbody td:first-child {display:flex; align-items:center; min-width:0; padding:0; border:0; max-width:100%}
+  .result {grid-area:result}
+  .stage {grid-area:stage; flex-direction:column; justify-content:center}
+  .cases .customer {grid-area:client; font-size:13px; padding-left:47px}
+  .cases .ranking {grid-area:rank; gap:6px}
+  .history {grid-area:trend; justify-content:flex-end}
+  .cases .updated {grid-area:updated; padding-left:47px; font-size:12px}
+  .cases .drill {display:none}
+  .spark {width:82px}
+  .metric {--size:40px}
+}
+@media(max-width:600px) {
+  .case-actions {width:100%; justify-content:space-between}
+  .case-actions button {padding-inline:12px}
+  .client-pick .popup {left:0; right:auto}
+  .metrics {gap:10px}
+  .metric {--gap:10px; --size:35px; --inset:12px; padding-block:12px}
+  .metric dt {font-size:12.5px}
+  .metric dd {font-size:23px}
+  .metric-mark {border-radius:10px}
+  .metric-mark svg {width:19px}
+  .case-toolbar {padding:12px 15px 15px}
+  .case-toolbar h2 {font-size:17px}
+  .case-controls {gap:8px}
+  .search-box kbd {display:none}
+  .search-box input[type=search] {padding-right:9px; font-size:14px}
+  .cases tbody tr {grid-template-columns:minmax(0,1fr) auto auto; gap:10px;
+    grid-template-areas:"result result result" "client rank trend" "updated updated stage"; padding:15px}
+  .cases .customer,.cases .updated {padding-left:0}
+  .cases .customer {color:var(--ink-2)}
+  .cases .ranking:before {content:"排名"; font-size:12px; color:var(--ink-2)}
+  .cases .stage {align-items:flex-end}
+  .cases .route-label {max-width:110px; text-align:right}
+  .source-line {font-size:12px}
+  .case-name {font-size:15px}
+  .cases .st {font-size:12px; padding:2px 8px}
+  .cases .history {min-width:76px}
+  .spark {height:24px; width:76px}
+  .origin {align-self:flex-start; margin-top:2px}
+}
+@media(max-width:360px) {
+  .metric {--gap:7px; --size:29px; --inset:9px}
+  .case-actions {gap:6px}
+  .case-actions button,.case-actions .pick>summary {gap:5px; padding-inline:8px}
+}

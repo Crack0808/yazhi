@@ -1,0 +1,11 @@
+# 僅示範在現有 Caddyfile 頂層新增的區塊。沿用主站實際路徑和安全限制。
+(sw-multisite) {
+    root * /var/www/wordpress
+    @private path /.git/* /.env /wp-config.php /readme.html /license.txt
+    respond @private 403
+    @uploads path_regexp uploadPHP (?i)^/wp-content/uploads/.*\.php
+    respond @uploads 403
+    php_fastcgi unix//run/php/php8.3-fpm.sock
+    file_server
+}
+import /var/lib/serpwatch-sites/*.caddy

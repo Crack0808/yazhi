@@ -1,0 +1,10 @@
+{
+  "network": "https://main.example",
+  "public_ip": "192.0.2.10",
+  "server": "auto",
+  "wp_path": "/var/www/wordpress",
+  "wp_cli": "/usr/local/bin/wp",
+  "sites_dir": "/var/lib/serpwatch-sites",
+  "caddy": "/usr/bin/caddy",
+  "caddyfile": "/etc/caddy/Caddyfile"
+}

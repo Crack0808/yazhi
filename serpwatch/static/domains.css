@@ -1,0 +1,92 @@
+.view-domains .filters {border-bottom:1px solid var(--border);gap:24px;margin-bottom:20px;flex-wrap:nowrap;overflow:auto;scrollbar-width:none}
+.view-domains .filters a {padding:8px 2px 11px;margin-bottom:-1px;font-size:14px;font-weight:550;white-space:nowrap;border-radius:0;border-bottom:2px solid transparent}
+.view-domains .filters a.on,.view-domains .filters a:hover {background:transparent}
+.view-domains .filters a:hover:not(.on) {color:var(--ink)}
+.view-domains .filters a.on {border-color:currentColor}
+.dgrid,.dcols {display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:20px}
+.dgrid.sites {grid-template-columns:minmax(0,2fr) minmax(0,3fr);align-items:start}
+.dgrid.writing {grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);align-items:start}
+.dcols {grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);gap:14px}
+.dgrid>* {min-width:0}
+.dhead,.dline,.dactions,.checks,.scan-status,.view-domains h2,.checks label {display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.dhead {justify-content:space-between;margin-bottom:14px}
+.dhead h2,.view-domains .editor fieldset {margin:0}
+.view-domains h2 {font-size:16px;display:block}
+.view-domains h2 .ico {margin:-3px 9px 0 0;color:var(--accent)}
+.view-domains small,.tiny,.footnote,.effects p {font-size:13px;color:var(--ink-2);font-weight:400;line-height:1.7}
+.view-domains h2 small {margin-left:7px}
+.dgrid form {display:grid;gap:14px;align-content:start}
+.dgrid form+form,.dgrid p+.dline,.dgrid .dline+p,.dgrid p+form,.dgrid details[open] p,.google form+p {margin-top:14px}
+.dgrid form>button {justify-self:start}
+.dgrid label {font-size:14px;font-weight:600;display:block;min-width:0}
+.dgrid label input:not([type=checkbox]),.dgrid label select,.dgrid label textarea {display:block;margin-top:7px;font-weight:400}
+.dgrid .checks {gap:8px 22px}
+.checks label {font-size:14px;font-weight:450}
+.checks input {margin:0 3px 0 0;vertical-align:-2px;width:16px;height:16px}
+.scanbox {display:flex;flex-direction:column}
+.scanbox form {flex:1;display:flex;flex-direction:column}
+.dactions {margin-top:auto;justify-content:flex-end}
+.scanbox textarea {flex:1}
+.dline select {width:auto;min-width:120px}
+.dline:has(.quiet) {gap:14px}
+.view-domains .quiet {color:var(--accent);background:none;border:0;box-shadow:none;padding:5px 0;white-space:nowrap}
+.view-domains .quiet:hover {text-decoration:underline}
+.scan-status {font-size:14px;color:var(--ink-2);margin-bottom:15px;overflow-wrap:anywhere}
+[data-busy="1"] .scan-status {color:var(--accent)}
+.blank {display:flex;flex-direction:column;align-items:center;text-align:center;padding:36px 14px;gap:10px}
+.blank h3 {margin:0}
+.blank .ico {color:var(--accent)}
+.blank p,.guide p,.connect-note ol {font-size:14px;color:var(--ink-2);line-height:1.8;max-width:52ch}
+.footnote {border-top:1px solid var(--grid);padding-top:14px;margin-top:12px}
+.connect-note ol {padding-left:22px}
+.connect-note li,.guide p+p {margin-top:10px}
+.google {border-top:1px solid var(--grid);padding-top:17px;margin-top:16px}
+.google summary {color:var(--accent);font-weight:550}
+.dgrid .dhead,.google strong,.article-url {overflow-wrap:anywhere}
+.google strong {font-size:14px}
+.editor fieldset {border:0;min-width:0;padding:0;display:grid;gap:18px}
+.editor textarea {font-size:16px;line-height:1.85}
+.editor .dactions {padding-top:15px;border-top:1px solid var(--grid)}
+
+.view-domains .derror {color:var(--bad-ink);background:var(--chip-negative)}
+.view-domains .pick>summary {overflow-wrap:anywhere;white-space:normal}
+.view-domains .desc {font-size:13px;color:var(--ink-2);max-width:310px}
+@media(max-width:930px){
+  .dgrid,.dgrid.sites,.dgrid.writing {grid-template-columns:1fr;gap:0}
+  .view-domains .page-heading {flex-wrap:wrap}
+}
+@media(max-width:640px) {
+  .view-domains .filters {gap:14px;justify-content:space-between;margin-bottom:16px}
+  .view-domains .filters a {font-size:13px}
+  .view-domains th,.view-domains td {padding:10px}
+  .view-domains .table-wrap table {min-width:680px}
+  .view-domains .dcols {grid-template-columns:1fr}
+  .view-domains .filters a {padding-inline:0}
+  .dgrid input[type=file] {font-size:13px}
+  .dactions button {flex-grow:1}
+  .dgrid .dline {gap:10px}
+}
+.build-config summary {color:var(--accent); font-size:14px}
+.build-config {margin:13px 0 18px}
+.build-config .btn {margin-top:12px}
+.build-guide {padding-left:20px;font-size:14px;color:var(--ink-2)}
+.build-guide li+li {margin-top:7px}
+.build-config form {margin-top:15px}
+.registrar-settings:not([hidden]) {display:grid;gap:12px}
+.registrar-settings,.ns-choice {padding:15px;border:1px solid var(--border);border-radius:10px;background:var(--bg);min-width:0;overflow-wrap:anywhere}
+.registrar-settings summary,.ns-summary summary {font-size:13px;color:var(--accent);cursor:pointer}
+.registrar-settings summary+label,.ns-choice p,.ns-summary {margin-top:8px}
+.ns-choice:has(:checked) {border-color:var(--accent)}
+.ns-summary {max-width:32ch;white-space:normal;overflow-wrap:anywhere}
+.ns-summary p {margin-top:6px}
+.build-flow {font-size:13px;color:var(--ink-2);border-block:1px solid var(--grid);padding-block:13px}
+.build .connected-url {overflow-wrap:anywhere}
+.build-batch form {gap:17px}
+.build-batch .dactions+p {text-align:right}
+#build-jobs .tiny {max-width:52ch}
+#build-jobs td:last-child {white-space:nowrap}
+@media(max-width:540px) {
+  .view-domains .filters {display:grid;grid-template-columns:1fr 1fr;gap:2px 12px;text-align:center}
+  .view-domains .filters a {padding-block:9px}
+  .build .dhead .btn {padding:7px 9px}
+}

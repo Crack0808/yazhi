@@ -1,0 +1,92 @@
+{
+  "vocus": {
+    "name": "方格子", "login": "https://vocus.cc/login", "home": "https://vocus.cc/",
+    "capability": "auto", "adapter": "vocus", "verified_login": true,
+    "login_hint": "登入方格子後，展開右上角個人選單或開啟本人的個人頁面。",
+    "hint": "核對本人身分、沙龍與內容後，自動發布免費公開文章。"
+  },
+  "pixnet": {
+    "name": "痞客邦", "login": "https://www.pixnet.net/", "home": "https://www.pixnet.net/",
+    "capability": "auto", "adapter": "blogs",
+    "login_hint": "登入痞客邦後，打開右上角個人選單，讓工作台辨識你的部落格。",
+    "hint": "核對部落格身分與公開設定後發布新文章。若無法核對，會停止並顯示原因。"
+  },
+  "medium": {
+    "name": "Medium", "login": "https://medium.com/", "home": "https://medium.com/",
+    "capability": "assist", "adapter": "blogs",
+    "login_hint": "在 Medium 選 Sign in，登入後展開頭像選單。",
+    "hint": "開啟 Medium 編輯器，請核對作者，在原站完成文章並按 Publish。"
+  },
+  "104": {
+    "name": "104 招募管理", "login": "https://vip.104.com.tw/", "home": "https://vip.104.com.tw/",
+    "capability": "manage", "adapter": "managed",
+    "login_hint": "選擇企業登入，確認目前管理的公司與權限。",
+    "hint": "開啟 104 招募管理，選擇公司並更新公司介紹。請回填對外公開的公司頁網址。"
+  },
+  "facebook": {
+    "name": "Facebook", "login": "https://www.facebook.com/login/", "home": "https://www.facebook.com/",
+    "capability": "auto", "adapter": "facebook", "verified_login": true,
+    "login_hint": "登入後切換為粉絲專頁，開啟該專頁的管理畫面與個人檔案選單。",
+    "hint": "核對粉絲專頁與公開範圍後發布單篇文字貼文。僅限有管理權的專頁。"
+  },
+  "instagram": {
+    "name": "Instagram", "login": "https://www.instagram.com/accounts/login/", "home": "https://www.instagram.com/",
+    "capability": "auto", "adapter": "instagram", "verified_login": true,
+    "login_hint": "登入後核對側欄的 Instagram 個人檔案。",
+    "hint": "上傳一張本機 JPEG 圖片，標題和正文合併為說明。請使用公開帳號。"
+  },
+  "threads": {
+    "name": "Threads", "login": "https://www.threads.com/login", "home": "https://www.threads.com/",
+    "capability": "auto", "adapter": "threads", "verified_login": true, "intent": "https://www.threads.com/intent/post?text=",
+    "login_hint": "登入後開啟自己的公開個人檔案，核對帳號。",
+    "hint": "發布一則公開文字串文。標題與正文以空行分隔，合計最多 500 字。"
+  },
+  "x": {
+    "name": "X", "login": "https://x.com/i/flow/login", "home": "https://x.com/home",
+    "capability": "assist", "adapter": "social", "intent": "https://x.com/intent/tweet?text=",
+    "login_hint": "登入 X，確認側欄的個人資料。",
+    "hint": "可在專屬視窗的稿件頁選擇帶入 X。確認文字長度和帳號後在原站發布。"
+  },
+  "linkedin": {
+    "name": "LinkedIn", "login": "https://www.linkedin.com/login", "home": "https://www.linkedin.com/feed/",
+    "capability": "assist", "adapter": "social",
+    "login_hint": "登入後展開「我」的個人選單。",
+    "hint": "選擇具有發文權限的公司專頁或個人檔案，在 LinkedIn 建立貼文並確認發布。"
+  },
+  "youtube": {
+    "name": "YouTube", "login": "https://www.youtube.com/", "home": "https://www.youtube.com/",
+    "capability": "auto", "adapter": "youtube", "verified_login": true, "permission": true,
+    "login_hint": "點選右上角登入並切換至正確頻道，展開頻道選單。",
+    "hint": "僅發布純文字社群貼文，需有發文功能及 YouTube 事先書面許可。上傳影片請在進階設定選擇官方授權。"
+  },
+  "github": {
+    "name": "GitHub", "login": "https://github.com/login", "home": "https://github.com/",
+    "capability": "auto", "adapter": "gist", "editor": "https://gist.github.com/",
+    "login_hint": "登入後展開右上角的個人選單，核對使用者名稱。",
+    "hint": "以 README.md 建立公開 Gist。僅限自己的技術筆記或程式碼，請勿放入機密、廣告或重複文案。"
+  },
+  "press": {
+    "name": "PR Newswire", "login": "https://portal.prnewswire.com/", "home": "https://portal.prnewswire.com/",
+    "capability": "manage", "adapter": "managed",
+    "login_hint": "登入 PR Newswire 會員中心，確認所屬企業。",
+    "hint": "開啟 PR Newswire，請在原站核對新聞稿、發送地區、費用與審核要求後自行送出。"
+  },
+  "podcast": {
+    "name": "Spotify for Creators", "login": "https://creators.spotify.com/", "home": "https://creators.spotify.com/",
+    "capability": "manage", "adapter": "managed",
+    "login_hint": "在 Spotify for Creators 選 Log in，登入並選擇節目。",
+    "hint": "開啟 Spotify for Creators，請選擇節目，上傳音檔或影片，填寫單集介紹後發布。"
+  },
+  "crunchbase": {
+    "name": "Crunchbase", "login": "https://www.crunchbase.com/login", "home": "https://www.crunchbase.com/",
+    "capability": "manage", "adapter": "managed",
+    "login_hint": "登入 Crunchbase，確認具有目標組織的編輯權限。",
+    "hint": "請開啟有權維護的組織頁面，核對資料及來源後儲存，回填公開組織網址。"
+  },
+  "wikipedia": {
+    "name": "中文維基百科", "login": "https://zh.wikipedia.org/wiki/Special:UserLogin", "home": "https://zh.wikipedia.org/",
+    "capability": "manage", "adapter": "managed",
+    "login_hint": "登入中文維基百科，確認右上角的使用者名稱。",
+    "hint": "請遵守中立及利益衝突揭露原則。有利益關係時，請附可靠來源至討論頁提出修改建議。"
+  }
+}
